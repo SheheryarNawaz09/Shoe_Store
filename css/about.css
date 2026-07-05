@@ -1,0 +1,143 @@
+/* ABOUT PAGE */
+
+.about-section {
+    background: #f7f3dc;
+    padding: 40px 8%;
+}
+
+/* Header */
+
+.about-header {
+    margin-bottom: 50px;
+}
+
+.about-header h1 {
+    font-size: 3rem;
+    color: #2d2d2d;
+    margin-bottom: 10px;
+}
+
+.about-header p {
+    color: #444;
+    font-size: 1.2rem;
+}
+
+/* Story */
+
+.story-section {
+    margin-bottom: 50px;
+}
+
+.story-section h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: #2d2d2d;
+}
+
+.story-section p {
+    line-height: 1.8;
+    color: #333;
+}
+
+/* Mission Vision */
+
+.mission-vision {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 50px;
+    flex-wrap: wrap;
+}
+
+.info-card {
+    flex: 1;
+    min-width: 300px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+
+    text-align: center;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.info-card h2 {
+    margin-bottom: 15px;
+    color: #2d2d2d;
+}
+
+.info-card p {
+    line-height: 1.8;
+}
+
+/* Features */
+
+.features-section h2 {
+    margin-bottom: 25px;
+    color: #2d2d2d;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+}
+
+.feature-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 25px;
+
+    text-align: center;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.feature-card img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+
+    margin-bottom: 15px;
+}
+
+.feature-card h3 {
+    margin-bottom: 10px;
+    color: #2d2d2d;
+}
+
+.feature-card p {
+    line-height: 1.8;
+    color: #444;
+}
+
+/* Quote */
+
+.quote-section {
+    margin-top: 50px;
+    color: #444;
+    font-style: italic;
+}
+
+/* Responsive */
+
+@media(max-width: 992px) {
+
+    .features-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media(max-width: 768px) {
+
+    .mission-vision {
+        flex-direction: column;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-header h1 {
+        font-size: 2.2rem;
+    }
+}
