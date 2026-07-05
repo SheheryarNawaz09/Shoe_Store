@@ -25,29 +25,37 @@ body{
 header{
 
     background:var(--cream);
-
     display:flex;
-
     justify-content:space-between;
-
     align-items:center;
-
     padding:15px 60px;
+    position:sticky;
+    top:0;
+    z-index:1000;
 
 }
 
 .logo img{
 
-    width:120px;
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    object-fit:cover;
+    border:3px solid var(--sage);
+    transition:.3s;
+
+}
+
+.logo img:hover{
+
+    transform:scale(1.08);
 
 }
 
 nav ul{
 
     list-style:none;
-
     display:flex;
-
     gap:25px;
 
 }
@@ -55,12 +63,9 @@ nav ul{
 nav ul li a{
 
     text-decoration:none;
-
     color:var(--brown);
-
     font-weight:bold;
-
-    transition:0.3s;
+    transition:.3s;
 
 }
 
@@ -70,18 +75,36 @@ nav ul li a:hover{
 
 }
 
+.header-icons{
+
+    display:flex;
+    align-items:center;
+    gap:18px;
+
+}
+
+.header-icons img{
+
+    width:35px;
+    height:35px;
+    transition:.3s;
+    cursor:pointer;
+
+}
+
+.header-icons img:hover{
+
+    transform:scale(1.15);
+
+}
+
 .hero{
 
     display:grid;
-
     grid-template-columns:1fr 1fr;
-
     align-items:center;
-
     gap:50px;
-
     padding:60px;
-
     background:var(--sand);
 
 }
@@ -95,7 +118,6 @@ nav ul li a:hover{
 .hero h2{
 
     color:#7c8b5d;
-
     margin:15px 0;
 
 }
@@ -103,7 +125,6 @@ nav ul li a:hover{
 .hero p{
 
     margin-bottom:25px;
-
     line-height:1.8;
 
 }
@@ -111,14 +132,11 @@ nav ul li a:hover{
 .hero a{
 
     text-decoration:none;
-
-    background:#4b3d32;
-
+    background:var(--brown);
     color:white;
-
     padding:12px 22px;
-
     border-radius:5px;
+    transition:.3s;
 
 }
 
@@ -131,7 +149,6 @@ nav ul li a:hover{
 .hero img{
 
     width:100%;
-
     border-radius:10px;
 
 }
@@ -139,7 +156,6 @@ nav ul li a:hover{
 .featured{
 
     width:90%;
-
     margin:60px auto;
 
 }
@@ -147,7 +163,6 @@ nav ul li a:hover{
 .featured h2{
 
     text-align:center;
-
     margin-bottom:40px;
 
 }
@@ -155,9 +170,7 @@ nav ul li a:hover{
 .products{
 
     display:grid;
-
     grid-template-columns:repeat(3,1fr);
-
     gap:30px;
 
 }
@@ -165,16 +178,11 @@ nav ul li a:hover{
 .card{
 
     background:white;
-
     text-align:center;
-
     border-radius:10px;
-
     overflow:hidden;
-
-    box-shadow:0 5px 15px rgba(0,0,0,0.15);
-
-    transition:0.3s;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transition:.3s;
 
 }
 
@@ -187,9 +195,7 @@ nav ul li a:hover{
 .card img{
 
     width:100%;
-
     height:250px;
-
     object-fit:cover;
 
 }
@@ -203,9 +209,7 @@ nav ul li a:hover{
 .card p{
 
     color:green;
-
     font-size:20px;
-
     font-weight:bold;
 
 }
@@ -213,18 +217,13 @@ nav ul li a:hover{
 .card a{
 
     display:inline-block;
-
-    margin:20px;
-
     text-decoration:none;
-
-    background:#4b3d32;
-
+    background:var(--brown);
     color:white;
-
-    padding:10px 20px;
-
+    padding:10px 18px;
     border-radius:5px;
+    margin:10px 6px;
+    transition:.3s;
 
 }
 
@@ -234,18 +233,28 @@ nav ul li a:hover{
 
 }
 
+.cart-btn{
+
+    background:var(--sage);
+    color:var(--brown);
+    font-weight:bold;
+
+}
+
+.cart-btn:hover{
+
+    background:#7c8b5d;
+    color:white;
+
+}
+
 .about-preview{
 
     width:90%;
-
     margin:60px auto;
-
     background:var(--cream);
-
     text-align:center;
-
     padding:50px;
-
     border-radius:10px;
 
 }
@@ -259,7 +268,6 @@ nav ul li a:hover{
 .about-preview p{
 
     margin-bottom:25px;
-
     line-height:1.8;
 
 }
@@ -267,14 +275,11 @@ nav ul li a:hover{
 .about-preview a{
 
     text-decoration:none;
-
-    background:#4b3d32;
-
+    background:var(--brown);
     color:white;
-
     padding:10px 20px;
-
     border-radius:5px;
+    transition:.3s;
 
 }
 
@@ -284,71 +289,55 @@ nav ul li a:hover{
 
 }
 
-/* Footer Updated by Arpita*/
-
 footer{
-    background:#d8dbbb;
+
+    background:var(--cream);
     margin-top:60px;
-    padding:60px 0 25px;
+
 }
 
 .footer-container{
-    width:85%;
+
+    width:90%;
     margin:auto;
     display:grid;
-    grid-template-columns:repeat(4,1fr);
+    grid-template-columns:repeat(3,1fr);
     gap:40px;
+    padding:40px 0;
+
 }
 
 .footer-container h3{
-    font-size:22px;
+
     margin-bottom:15px;
-    color:#2f2f2f;
+
 }
 
-.footer-container p,
-.footer-container li{
-    font-size:18px;
-    line-height:1.8;
-    color:#333;
-}
+.footer-container p{
 
-.footer-container ul{
-    list-style:none;
+    line-height:30px;
+
 }
 
 .footer-container a{
+
     text-decoration:none;
-    color:#333;
+    color:var(--brown);
+    line-height:30px;
+
 }
 
 .footer-container a:hover{
-    color:black;
-}
 
-footer hr{
-    width:85%;
-    margin:30px auto;
-    border:none;
-    border-top:1px solid #9c9c9c;
+    color:#7c8b5d;
+
 }
 
 .copyright{
+
     text-align:center;
-    font-size:18px;
-    color:#333;
-    margin-top:10px;
-}
+    padding:20px;
+    border-top:1px solid #d8d8d8;
+    font-weight:bold;
 
-@media(max-width:768px){
-    .footer-container{
-        grid-template-columns:repeat(2,1fr);
-    }
-}
-
-@media(max-width:600px){
-    .footer-container{
-        grid-template-columns:1fr;
-        text-align:center;
-    }
 }
