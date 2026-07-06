@@ -2,193 +2,202 @@
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>NYKA | My Profile</title>
-
     <link rel="stylesheet" href="../css/profile.css">
-
 </head>
 
 <body>
 
-<header>
+<header class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container-fluid navbar-container-override">
+        
+        <!-- Brand Logo -->
+        <div class="brand-logo-wrapper">
+            <a class="navbar-brand brand-logo-link" href="index.html" aria-label="NYKA Home">
+                <img src="../images/logo22.jpeg" alt="NYKA Logo" class="main-logo-img">
+            </a>
+        </div>
 
-    <div class="logo">
+        <!-- Official Bootstrap Hamburger Toggler Button -->
+        <!-- <button class="navbar-toggler custom-toggler-btn" type="button" data-bs-toggle="collapse" data-bs-target="#nykaNavbarContent" aria-controls="nykaNavbarContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button> -->
 
-        <a href="index.html">
+        <!-- Collapsible Wrapper -->
+        <div class="collapse navbar-collapse" id="nykaNavbarContent">
+            <ul class="navbar-nav mx-auto nav-links-list">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+                <li class="nav-item"><a class="nav-link" href="men.html">Men</a></li>
+                <li class="nav-item"><a class="nav-link" href="women.html">Women</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item"><a class="nav-link faq-nav-btn" href="faq.html">FAQ</a></li>
+            </ul>
+        </div>
 
-            <img src="../images/NYKA_Logo.png" alt="NYKA Logo">
-
-        </a>
+        <!-- Action Icons (Profile & Cart Badge) - Completely Static -->
+        <div class="header-actions">
+            <a href="profile.html" class="action-btn-wrapper static-profile-active" aria-label="View Profile">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="action-icon-svg">
+                    <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+            </a>
+            <a href="cart.html" class="action-btn-wrapper" aria-label="View Shopping Cart">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="action-icon-svg">
+                    <circle cx="9" cy="21" r="1"></circle>
+                    <circle cx="20" cy="21" r="1"></circle>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                </svg>
+                <span class="cart-badge">3</span>
+            </a>
+        </div>
 
     </div>
-
-    <nav>
-
-        <ul>
-
-            <li><a href="index.html">Home</a></li>
-            <li><a href="products.html">Products</a></li>
-            <li><a href="men.html">Men</a></li>
-            <li><a href="women.html">Women</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="contact.html">Contact</a></li>
-            <li><a href="faq.html">FAQ</a></li>
-
-        </ul>
-
-    </nav>
-
-    <div class="header-icons">
-
-        <a href="profile.html">
-
-            <img src="../images/profile.png" alt="Profile">
-
-        </a>
-
-        <a href="cart.html">
-
-            <img src="../images/cart.png" alt="Cart">
-
-        </a>
-
-    </div>
-
 </header>
 
-<main>
+<main class="profile-wrapper">
+    <!-- Left Column: User Overview Card -->
+    <section class="profile-sidebar">
+        <div class="profile-card">
+            <div class="avatar-wrapper">
+                <!-- Premium E-Commerce Profile SVG Icon Replacement -->
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#c5a059" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="profile-avatar-svg">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+            </div>
+            <h1>Welcome to NYKA</h1>
+            <h2>John Doe</h2>
+            <p class="membership-badge">Premium Member</p>
+        </div>
+    </section>
 
-<section class="profile">
+    <!-- Right Column: Personal Info and Account Options -->
+    <div class="profile-content-main">
+        <section class="information">
+            <h2>Personal Information</h2>
+            <div class="info-list-container">
+                <div class="info-row-item">
+                    <span class="info-label">Name</span>
+                    <span class="info-value">John Doe</span>
+                </div>
+                <div class="info-row-item">
+                    <span class="info-label">Email</span>
+                    <span class="info-value">johndoe@gmail.com</span>
+                </div>
+                <div class="info-row-item">
+                    <span class="info-label">Phone</span>
+                    <span class="info-value">+91 98765 43210</span>
+                </div>
+                <div class="info-row-item">
+                    <span class="info-label">Address</span>
+                    <span class="info-value">Hyderabad, Telangana, India</span>
+                </div>
+            </div>
+        </section>
 
-    <div class="profile-card">
-
-        <img src="../images/profile.png" alt="Profile Picture">
-
-        <h1>Welcome to NYKA</h1>
-
-        <h2>John Doe</h2>
-
-        <p>Premium Member</p>
-
+        <section class="options">
+            <h2>My Account</h2>
+            <div class="option-container">
+                <a href="#" class="option-item">
+                    <span>My Orders</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </a>
+                <a href="#" class="option-item">
+                    <span>Wishlist</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </a>
+                <a href="cart.html" class="option-item">
+                    <span>Shopping Cart</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </a>
+                <a href="#" class="option-item">
+                    <span>Saved Addresses</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </a>
+                <a href="#" class="option-item">
+                    <span>Settings</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </a>
+                <a href="index.html" class="option-item logout-link">
+                    <span>Logout</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>
+                </a>
+            </div>
+        </section>
     </div>
-
-</section>
-
-<section class="information">
-
-    <h2>Personal Information</h2>
-
-    <table>
-
-        <tr>
-
-            <td><strong>Name</strong></td>
-
-            <td>John Doe</td>
-
-        </tr>
-
-        <tr>
-
-            <td><strong>Email</strong></td>
-
-            <td>johndoe@gmail.com</td>
-
-        </tr>
-
-        <tr>
-
-            <td><strong>Phone</strong></td>
-
-            <td>+91 9876543210</td>
-
-        </tr>
-
-        <tr>
-
-            <td><strong>Address</strong></td>
-
-            <td>Hyderabad, Telangana, India</td>
-
-        </tr>
-
-    </table>
-
-</section>
-
-<section class="options">
-
-    <h2>My Account</h2>
-
-    <div class="option-container">
-
-        <a href="#">My Orders</a>
-
-        <a href="#">Wishlist</a>
-
-        <a href="cart.html">Shopping Cart</a>
-
-        <a href="#">Saved Addresses</a>
-
-        <a href="#">Settings</a>
-
-        <a href="index.html">Logout</a>
-
-    </div>
-
-</section>
-
 </main>
 
-<footer>
+<footer class="footer">
+    <a href="#" class="back-to-top">Back to top</a>
 
-    <div class="footer-container">
-
-        <div>
-
-            <h3>NYKA</h3>
-
-            <p>Heritage & Craftsmanship</p>
-
+    <div class="footer-grid-layout">
+        <div class="footer-links-column">
+            <h4>Get to Know Us</h4>
+            <a href="#atelier">The Atelier Registry</a>
+            <a href="#exhibit">Exhibition Deck</a>
+            <a href="#">Heritage & Craftsmanship</a>
+            <a href="#">Press Releases</a>
+            <a href="#">Footwear Architecture Science</a>
         </div>
 
-        <div>
-
-            <h3>Quick Links</h3>
-
-            <a href="index.html">Home</a><br>
-            <a href="products.html">Products</a><br>
-            <a href="men.html">Men</a><br>
-            <a href="women.html">Women</a><br>
-            <a href="about.html">About</a>
-
+        <div class="footer-links-column">
+            <h4>Connect with Us</h4>
+            <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+            <a href="https://twitter.com" target="_blank" rel="noopener">Twitter</a>
+            <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
         </div>
 
-        <div>
-
-            <h3>Contact</h3>
-
-            <p>Hyderabad, India</p>
-
-            <p>support@nyka.com</p>
-
+        <div class="footer-links-column">
+            <h4>Atelier Partnership</h4>
+            <a href="#">Supply to NYKA</a>
+            <a href="#">Become a Design Affiliate</a>
+            <a href="#">Showcase Your Brand</a>
+            <a href="#">B2B Global Logistics</a>
         </div>
 
+        <div class="footer-links-column">
+            <h4>Let Us Help You</h4>
+            <a href="#">Your Account</a>
+            <a href="#">Secure Returns Vault</a>
+            <a href="#">Dimension Metrics Guide</a>
+            <a href="#">White-Glove Delivery</a>
+            <a href="#">Help Coordinates</a>
+        </div>
     </div>
 
-    <p class="copyright">
+    <div class="footer-subsidiaries-grid">
+        <div class="subsidiary-item">
+            <a href="#">NYKA Bespoke</a>
+            <span>Custom Architecture & Art</span>
+        </div>
+        <div class="subsidiary-item">
+            <a href="#">Atelier Web Services</a>
+            <span>Scalable Digital Fitting Systems</span>
+        </div>
+        <div class="subsidiary-item">
+            <a href="#">Audible Footsteps</a>
+            <span>Design Audio Documentaries</span>
+        </div>
+        <div class="subsidiary-item">
+            <a href="#">The Vault</a>
+            <span>Secure Structural Assets</span>
+        </div>
+    </div>
 
-        &copy; 2026 NYKA | Heritage & Craftsmanship
-
-    </p>
-
+    <div class="footer-bottom-bar">
+        <div class="footer-legal-links">
+            <a href="#">Conditions of Use & Sale</a>
+            <a href="#">Privacy Notice</a>
+            <a href="#">Interest-Based Ads</a>
+        </div>
+        <p>&copy; 1996-2026 NYKA HERITAGE ARCHITECTURE Inc. or its affiliates. All Rights Reserved.</p>
+    </div>
 </footer>
 
 </body>
-
 </html>

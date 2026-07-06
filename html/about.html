@@ -3,16 +3,64 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About NYKA</title>
-
-    <link rel="stylesheet" href="../css/style.css">
+    <title>NYKA | About Our Heritage</title>
     <link rel="stylesheet" href="../css/about.css">
 </head>
 <body>
 
+<header class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container-fluid navbar-container-override">
+        
+        <!-- Brand Logo -->
+        <div class="brand-logo-wrapper">
+            <a class="navbar-brand brand-logo-link" href="index.html" aria-label="NYKA Home">
+                <img src="../images/logo22.jpeg" alt="NYKA Logo" class="main-logo-img">
+            </a>
+        </div>
+
+        <!-- Official Bootstrap Hamburger Toggler Button -->
+        <!-- <button class="navbar-toggler custom-toggler-btn" type="button" data-bs-toggle="collapse" data-bs-target="#nykaNavbarContent" aria-controls="nykaNavbarContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button> -->
+
+        <!-- Collapsible Wrapper (textaltogglercontent) -->
+        <div class="collapse navbar-collapse" id="nykaNavbarContent">
+            <ul class="navbar-nav mx-auto nav-links-list">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+                <li class="nav-item"><a class="nav-link" href="men.html">Men</a></li>
+                <li class="nav-item"><a class="nav-link" href="women.html">Women</a></li>
+                <li class="nav-item"><a class="nav-link active-nav" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item"><a class="nav-link faq-nav-btn" href="faq.html">FAQ</a></li>
+            </ul>
+        </div>
+
+        <!-- Action Icons (Profile & Cart Badge) -->
+        <div class="header-actions">
+            <a href="profile.html" class="action-btn-wrapper" aria-label="View Profile">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="action-icon-svg">
+                    <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+            </a>
+            <a href="cart.html" class="action-btn-wrapper cart-toggle" aria-label="View Shopping Cart">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="action-icon-svg">
+                    <circle cx="9" cy="21" r="1"></circle>
+                    <circle cx="20" cy="21" r="1"></circle>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                </svg>
+                <span class="cart-badge">3</span>
+            </a>
+        </div>
+
+    </div>
+</header>
+
+<main>
     <section class="about-section">
 
-        <!-- Hero -->
+        <!-- Hero Heading -->
         <div class="about-header">
             <h1>About NYKA</h1>
             <p>Where timeless craftsmanship meets modern fashion.</p>
@@ -21,7 +69,6 @@
         <!-- Story -->
         <div class="story-section">
             <h2>Our Story</h2>
-
             <p>
                 NYKA was founded with a simple vision — to create premium footwear
                 that combines elegance, comfort, and durability.
@@ -30,12 +77,10 @@
             </p>
         </div>
 
-        <!-- Mission Vision -->
+        <!-- Mission Vision Grid -->
         <div class="mission-vision">
-
             <div class="info-card">
                 <h2>Our Mission</h2>
-
                 <p>
                     To provide high-quality footwear crafted with premium materials
                     while delivering exceptional comfort and timeless style to every customer.
@@ -44,70 +89,117 @@
 
             <div class="info-card">
                 <h2>Our Vision</h2>
-
                 <p>
                     To become one of India's most trusted premium footwear brands,
                     inspiring confidence through craftsmanship and innovation.
                 </p>
             </div>
-
         </div>
 
-        <!-- Features -->
+        <!-- Features Matrix -->
         <div class="features-section">
-
             <h2>Why Choose NYKA?</h2>
-
             <div class="features-grid">
-
                 <div class="feature-card">
-                    <img src="../images/quality.png" alt="Quality">
+                    <img src="../images/Comfort.png" alt="Quality">
                     <h3>Premium Quality</h3>
-                    <p>
-                        Carefully selected materials ensure long-lasting
-                        durability and comfort.
-                    </p>
+                    <p>Carefully selected materials ensure long-lasting durability and comfort.</p>
                 </div>
 
                 <div class="feature-card">
-                    <img src="../images/craftsmanship.png" alt="Craftsmanship">
+                    <img src="../images/Craftsmanship.png" alt="Craftsmanship">
                     <h3>Expert Craftsmanship</h3>
-                    <p>
-                        Every pair is designed with precision and
-                        attention to detail.
-                    </p>
+                    <p>Every pair is designed with precision and attention to detail.</p>
                 </div>
 
                 <div class="feature-card">
-                    <img src="../images/comfort.png" alt="Comfort">
+                    <img src="../images/Comfort.png" alt="Comfort">
                     <h3>Maximum Comfort</h3>
-                    <p>
-                        Engineered for all-day comfort without
-                        compromising on style.
-                    </p>
+                    <p>Engineered for all-day comfort without compromising on style.</p>
                 </div>
 
                 <div class="feature-card">
-                    <img src="../images/sustainability.png" alt="Sustainability">
+                    <img src="../images/Craftsmanship.png" alt="Sustainability">
                     <h3>Sustainability</h3>
-                    <p>
-                        We strive to reduce waste and encourage
-                        responsible manufacturing practices.
-                    </p>
+                    <p>We strive to reduce waste and encourage responsible manufacturing practices.</p>
                 </div>
-
             </div>
         </div>
 
         <!-- Quote -->
         <div class="quote-section">
-            <p>
-                "A great pair of shoes doesn't just complete an outfit —
-                it completes the journey."
-            </p>
+            <p>"A great pair of shoes doesn't just complete an outfit — it completes the journey."</p>
         </div>
 
     </section>
+</main>
+
+<footer class="footer">
+    <a href="#" class="back-to-top">Back to top</a>
+
+    <div class="footer-grid-layout">
+        <div class="footer-links-column">
+            <h4>Get to Know Us</h4>
+            <a href="#atelier">The Atelier Registry</a>
+            <a href="#exhibit">Exhibition Deck</a>
+            <a href="#">Heritage & Craftsmanship</a>
+            <a href="#">Press Releases</a>
+            <a href="#">Footwear Architecture Science</a>
+        </div>
+
+        <div class="footer-links-column">
+            <h4>Connect with Us</h4>
+            <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+            <a href="https://twitter.com" target="_blank" rel="noopener">Twitter</a>
+            <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+        </div>
+
+        <div class="footer-links-column">
+            <h4>Atelier Partnership</h4>
+            <a href="#">Supply to NYKA</a>
+            <a href="#">Become a Design Affiliate</a>
+            <a href="#">Showcase Your Brand</a>
+            <a href="#">B2B Global Logistics</a>
+        </div>
+
+        <div class="footer-links-column">
+            <h4>Let Us Help You</h4>
+            <a href="#">Your Account</a>
+            <a href="#">Secure Returns Vault</a>
+            <a href="#">Dimension Metrics Guide</a>
+            <a href="#">White-Glove Delivery</a>
+            <a href="#">Help Coordinates</a>
+        </div>
+    </div>
+
+    <div class="footer-subsidiaries-grid">
+        <div class="subsidiary-item">
+            <a href="#">NYKA Bespoke</a>
+            <span>Custom Architecture & Art</span>
+        </div>
+        <div class="subsidiary-item">
+            <a href="#">Atelier Web Services</a>
+            <span>Scalable Digital Fitting Systems</span>
+        </div>
+        <div class="subsidiary-item">
+            <a href="#">Audible Footsteps</a>
+            <span>Design Audio Documentaries</span>
+        </div>
+        <div class="subsidiary-item">
+            <a href="#">The Vault</a>
+            <span>Secure Structural Assets</span>
+        </div>
+    </div>
+
+    <div class="footer-bottom-bar">
+        <div class="footer-legal-links">
+            <a href="#">Conditions of Use & Sale</a>
+            <a href="#">Privacy Notice</a>
+            <a href="#">Interest-Based Ads</a>
+        </div>
+        <p>&copy; 1996-2026 NYKA HERITAGE ARCHITECTURE Inc. or its affiliates. All Rights Reserved.</p>
+    </div>
+</footer>
 
 </body>
 </html>

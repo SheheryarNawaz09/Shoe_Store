@@ -2,197 +2,243 @@
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>NYKA | Men's Collection</title>
-
     <link rel="stylesheet" href="../css/men.css">
-
 </head>
 
 <body>
 
-<header>
+<header class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container-fluid navbar-container-override">
+        
+        <!-- Brand Logo -->
+        <div class="brand-logo-wrapper">
+            <a class="navbar-brand brand-logo-link" href="index.html" aria-label="NYKA Home">
+                <img src="../images/logo22.jpeg" alt="NYKA Logo" class="main-logo-img">
+            </a>
+        </div>
 
-    <div class="logo">
+        <!-- Official Bootstrap Hamburger Toggler Button -->
+        <!-- <button class="navbar-toggler custom-toggler-btn" type="button" data-bs-toggle="collapse" data-bs-target="#nykaNavbarContent" aria-controls="nykaNavbarContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button> -->
 
-        <a href="index.html">
+        <!-- Collapsible Wrapper (textaltogglercontent) -->
+        <div class="collapse navbar-collapse" id="nykaNavbarContent">
+            <ul class="navbar-nav mx-auto nav-links-list">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+                <li class="nav-item"><a class="nav-link active-nav" href="men.html">Men</a></li>
+                <li class="nav-item"><a class="nav-link" href="women.html">Women</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item"><a class="nav-link faq-nav-btn" href="faq.html">FAQ</a></li>
+            </ul>
+        </div>
 
-            <img src="../images/NYKA_Logo.png" alt="NYKA Logo">
-
-        </a>
+        <!-- Action Icons (Profile & Cart Badge) -->
+        <div class="header-actions">
+            <a href="profile.html" class="action-btn-wrapper" aria-label="View Profile">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="action-icon-svg">
+                    <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+            </a>
+            <a href="cart.html" class="action-btn-wrapper cart-toggle" aria-label="View Shopping Cart">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="action-icon-svg">
+                    <circle cx="9" cy="21" r="1"></circle>
+                    <circle cx="20" cy="21" r="1"></circle>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                </svg>
+                <span class="cart-badge">3</span>
+            </a>
+        </div>
 
     </div>
-
-    <nav>
-
-        <ul>
-
-            <li><a href="index.html">Home</a></li>
-
-            <li><a href="products.html">Products</a></li>
-
-            <li><a class="active" href="men.html">Men</a></li>
-
-            <li><a href="women.html">Women</a></li>
-
-            <li><a href="about.html">About</a></li>
-
-            <li><a href="contact.html">Contact</a></li>
-
-        </ul>
-
-    </nav>
-
 </header>
-
 <main>
+    <section class="heading">
+        <h1>Men's Collection</h1>
+        <p>Premium handcrafted footwear designed for the modern gentleman.</p>
+    </section>
 
-<section class="heading">
+    <section class="products">
+        <!-- Product 1 -->
+        <article class="card">
+            <div class="card-img-wrapper">
+                <img src="../images/NYKA_Leather_Royale.png" alt="NYKA Leather Royale" class="card-img">
+            </div>
+            <div class="card-details">
+                <h3>NYKA Leather Royale</h3>
+                <p class="price">₹6,999</p>
+                <div class="button-container">
+                    <a href="#" class="buy-btn">Buy Now</a>
+                    <a href="cart.html" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
 
-    <h1>Men's Collection</h1>
+        <!-- Product 2 -->
+        <article class="card">
+            <div class="card-img-wrapper">
+                <img src="../images/NYKA_Signature_Limited.png" alt="NYKA Signature Limited" class="card-img">
+            </div>
+            <div class="card-details">
+                <h3>NYKA Signature Limited</h3>
+                <p class="price">₹8,499</p>
+                <div class="button-container">
+                    <a href="#" class="buy-btn">Buy Now</a>
+                    <a href="cart.html" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
 
-    <p>Premium handcrafted footwear designed for the modern gentleman.</p>
+        <!-- Product 3 -->
+        <article class="card">
+            <div class="card-img-wrapper">
+                <img src="../images/NYKA_Velocity_Pro.png" alt="NYKA Velocity Pro" class="card-img">
+            </div>
+            <div class="card-details">
+                <h3>NYKA Velocity Pro</h3>
+                <p class="price">₹5,999</p>
+                <div class="button-container">
+                    <a href="#" class="buy-btn">Buy Now</a>
+                    <a href="cart.html" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
 
-</section>
+        <!-- Product 4 -->
+        <article class="card">
+            <div class="card-img-wrapper">
+                <img src="../images/NYKA_Vintage_High.png" alt="NYKA Vintage High" class="card-img">
+            </div>
+            <div class="card-details">
+                <h3>NYKA Vintage High</h3>
+                <p class="price">₹7,499</p>
+                <div class="button-container">
+                    <a href="#" class="buy-btn">Buy Now</a>
+                    <a href="cart.html" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
 
-<section class="products">
+        <!-- Product 5 -->
+        <article class="card">
+            <div class="card-img-wrapper">
+                <img src="../images/NYKA_AirStride.png" alt="NYKA AirStride" class="card-img">
+            </div>
+            <div class="card-details">
+                <h3>NYKA AirStride</h3>
+                <p class="price">₹6,799</p>
+                <div class="button-container">
+                    <a href="#" class="buy-btn">Buy Now</a>
+                    <a href="cart.html" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
 
-    <article class="card">
+        <!-- Product 6 -->
+        <article class="card">
+            <div class="card-img-wrapper">
+                <img src="../images/NYKA_Midnight_Luxe.png" alt="NYKA Midnight Luxe" class="card-img">
+            </div>
+            <div class="card-details">
+                <h3>NYKA Midnight Luxe</h3>
+                <p class="price">₹8,999</p>
+                <div class="button-container">
+                    <a href="#" class="buy-btn">Buy Now</a>
+                    <a href="cart.html" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
+    </section>
 
-        <img src="../images/NYKA_Leather_Royale.png" alt="NYKA Leather Royale">
-
-        <h3>NYKA Leather Royale</h3>
-
-        <p>₹6,999</p>
-
-        <a href="#">Buy Now</a>
-
-    </article>
-
-    <article class="card">
-
-        <img src="../images/NYKA_Signature_Limited.png" alt="NYKA Signature Limited">
-
-        <h3>NYKA Signature Limited</h3>
-
-        <p>₹8,499</p>
-
-        <a href="#">Buy Now</a>
-
-    </article>
-
-    <article class="card">
-
-        <img src="../images/NYKA_Velocity_Pro.png" alt="NYKA Velocity Pro">
-
-        <h3>NYKA Velocity Pro</h3>
-
-        <p>₹5,999</p>
-
-        <a href="#">Buy Now</a>
-
-    </article>
-
-    <article class="card">
-
-        <img src="../images/NYKA_Vintage_High.png" alt="NYKA Vintage High">
-
-        <h3>NYKA Vintage High</h3>
-
-        <p>₹7,499</p>
-
-        <a href="#">Buy Now</a>
-
-    </article>
-
-    <article class="card">
-
-        <img src="../images/NYKA_AirStride.png" alt="NYKA AirStride">
-
-        <h3>NYKA AirStride</h3>
-
-        <p>₹6,799</p>
-
-        <a href="#">Buy Now</a>
-
-    </article>
-
-    <article class="card">
-
-        <img src="../images/NYKA_Midnight_Luxe.png" alt="NYKA Midnight Luxe">
-
-        <h3>NYKA Midnight Luxe</h3>
-
-        <p>₹8,999</p>
-
-        <a href="#">Buy Now</a>
-
-    </article>
-
-</section>
-
-<section class="description">
-
-    <h2>Crafted For Every Occasion</h2>
-
-    <p>
-
-        Our men's collection combines traditional craftsmanship with modern comfort.
-        Whether you're dressing for work, celebrations, or everyday elegance,
-        NYKA offers premium footwear that blends heritage with timeless style.
-
-    </p>
-
-</section>
-
+    <section class="description">
+        <h2>Crafted For Every Occasion</h2>
+        <p>
+            Our men's collection combines traditional craftsmanship with modern comfort.
+            Whether you're dressing for work, celebrations, or everyday elegance,
+            NYKA offers premium footwear that blends heritage with timeless style.
+        </p>
+    </section>
 </main>
 
-<footer>
+ <footer class="footer">
+    <!-- Back to Top Element -->
+    <a href="#" class="back-to-top">Back to top</a>
 
-    <div class="footer-container">
-
-        <div>
-
-            <h3>NYKA</h3>
-
-            <p>Heritage & Craftsmanship</p>
-
+    <div class="container footer-grid-layout">
+        <!-- Column 1: Brand / Get to Know Us -->
+        <div class="footer-links-column">
+            <h4>Get to Know Us</h4>
+            <a href="#atelier">The Atelier Registry</a>
+            <a href="#exhibit">Exhibition Deck</a>
+            <a href="#">Heritage & Craftsmanship</a>
+            <a href="#">Press Releases</a>
+            <a href="#">Footwear Architecture Science</a>
         </div>
 
-        <div>
-
-            <h3>Quick Links</h3>
-
-            <a href="index.html">Home</a><br>
-            <a href="products.html">Products</a><br>
-            <a href="women.html">Women</a><br>
-            <a href="about.html">About</a>
-
+        <!-- Column 2: Connect with Us -->
+        <div class="footer-links-column">
+            <h4>Connect with Us</h4>
+            <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+            <a href="https://twitter.com" target="_blank" rel="noopener">Twitter</a>
+            <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
         </div>
 
-        <div>
-
-            <h3>Contact</h3>
-
-            <p>Hyderabad, India</p>
-
-            <p>support@nyka.com</p>
-
+        <!-- Column 3: Make Money with Us -->
+        <div class="footer-links-column">
+            <h4>Atelier Partnership</h4>
+            <a href="#">Supply to NYKA</a>
+            <a href="#">Become a Design Affiliate</a>
+            <a href="#">Showcase Your Brand</a>
+            <a href="#">B2B Global Logistics</a>
         </div>
 
+        <!-- Column 4: Let Us Help You -->
+        <div class="footer-links-column">
+            <h4>Let Us Help You</h4>
+            <a href="#">Your Account</a>
+            <a href="#">Secure Returns Vault</a>
+            <a href="#">Dimension Metrics Guide</a>
+            <a href="#">White-Glove Delivery</a>
+            <a href="#">Help Coordinates</a>
+        </div>
     </div>
 
-    <p class="copyright">
+    <!-- Subsidiary / Service Showcase Grid (Like Amazon's AWS/IMDb sections) -->
+    <div class="footer-subsidiaries-grid">
+        <div class="subsidiary-item">
+            <a href="#">NYKA Bespoke</a>
+            <span>Custom Architecture & Art</span>
+        </div>
+        <div class="subsidiary-item">
+            <a href="#">Atelier Web Services</a>
+            <span>Scalable Digital Fitting Systems</span>
+        </div>
+        <div class="subsidiary-item">
+            <a href="#">Audible Footsteps</a>
+            <span>Design Audio Documentaries</span>
+        </div>
+        <div class="subsidiary-item">
+            <a href="#">The Vault</a>
+            <span>Secure Structural Assets</span>
+        </div>
+    </div>
 
-        © 2026 NYKA | Heritage & Craftsmanship
-
-    </p>
-
+    <!-- Bottom Bar with Legal and Copyright -->
+    <div class="footer-bottom-bar">
+        <div class="footer-legal-links">
+            <a href="#">Conditions of Use & Sale</a>
+            <a href="#">Privacy Notice</a>
+            <a href="#">Interest-Based Ads</a>
+        </div>
+        <p>&copy; 1996-2026 NYKA HERITAGE ARCHITECTURE Inc. or its affiliates. All Rights Reserved.</p>
+    </div>
 </footer>
 
 </body>
-
 </html>
